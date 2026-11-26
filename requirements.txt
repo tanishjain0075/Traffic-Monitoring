@@ -1,0 +1,14 @@
+numpy
+pandas
+opencv-python
+torch
+torchvision
+scikit-learn
+xgboost
+plotly
+streamlit
+pillow
+# YOLO26n and ByteTrack are installed via git+https URLs (see README)
+
+git+https://github.com/ultralytics/ultralytics.git#egg=ultralytics
+git+https://github.com/ifzhang/ByteTrack.git#egg=bytetrack
